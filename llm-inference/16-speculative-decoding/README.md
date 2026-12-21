@@ -1,9 +1,22 @@
 # Speculative decoding
 
-> **Simple me:** Chhota 'draft' model kai tokens guess karta hai, bada model unhe ek saath verify karta hai. Output wahi, speed zyada.
+> **Ek line me:** Chhota 'draft' model kai tokens guess karta hai, bada model unhe ek saath verify karta hai. Output wahi, speed zyada.
 
-## What it is
+## Definition
 A small draft model proposes several next tokens. The large target model checks all of them in a single forward pass and accepts the longest correct prefix, plus one token of its own. With the right acceptance rule the output distribution is the same as the target model alone. Variants avoid a separate draft model (for example Medusa, EAGLE, n-gram lookup).
+
+## Hinglish me samjho
+- Ek chhota draft model kai tokens guess karta hai. Bada model unhe ek hi forward pass me verify karta hai.
+- Intern draft likhta hai aur senior sirf check karke sign karta hai. Sahi tokens rakh liye, jahan galti hui wahin se senior khud likhta hai.
+- Output wahi rehta hai jo bade model se aata, sirf speed badhti hai. Speedup is par depend karta hai ki draft kitna sahi guess karta hai.
+
+## Examples
+
+**Example 1: Ek step me kai tokens**
+Draft ne 5 tokens guess kiye. Bade model ne verify kiya: 4 sahi, 5va galat. Us step me 4 tokens plus bade model ka apna 1 token mile, yaani ek step me 5 tokens.
+
+**Example 2: Jab fayda nahi**
+Draft ke guess aksar galat ho (acceptance rate kam) to bade model ka kaam bekar jata hai aur speedup nahi milta.
 
 ## Why it matters
 Decode is memory-bound, so verifying several tokens costs about the same as generating one. When the draft is often right, you get several tokens per large-model step.

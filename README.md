@@ -2,7 +2,7 @@
 
 My notes for Generative AI engineering interviews. One folder per topic, each with a short explanation, likely interview questions with answers, and a section for my own questions.
 
-Notes mix English (for interview answers) and a one-line Hinglish summary (for quick revision).
+Each topic has an English definition (for interviews), a Hinglish explanation and two worked examples (for quick revision).
 
 ## Topics
 
@@ -16,7 +16,7 @@ More areas will be added here (RAG, agents, evaluation, guardrails, system desig
 
 1. Open the topic folder and its `README.md`.
 2. Add the question under **My own questions** (or under **Interview questions** once you have a good answer).
-3. For a new topic, copy [`_template`](_template/README.md) into the right area folder and number it.
+3. For a new topic, copy [`_template`](_template/README.md) (it has the same sections) into the right area folder and number it.
 
 ## Notes
 

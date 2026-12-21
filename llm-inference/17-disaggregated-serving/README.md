@@ -1,9 +1,22 @@
 # Disaggregated serving
 
-> **Simple me:** Prefill aur decode ko alag GPU pools pe chalana, taaki ek doosre ko slow na kare.
+> **Ek line me:** Prefill aur decode ko alag GPU pools pe chalana, taaki ek doosre ko slow na kare.
 
-## What it is
+## Definition
 Prefill and decode run on separate groups of GPUs. A request is prefilled on a prefill GPU, then its KV cache is sent to a decode GPU that generates the tokens. Each pool can use its own hardware, parallelism setting and scaling. Research systems include DistServe and Splitwise.
+
+## Hinglish me samjho
+- Prefill aur decode ko alag GPU pools pe chalao. Restaurant me kitchen aur serving counter ki alag teams.
+- Prefill GPU prompt padhta hai, phir KV cache decode GPU ko bhejta hai, jo tokens banata hai.
+- Fayda: dono ek doosre ko slow nahi karte aur har pool apne hisaab se tune hota hai. Kharcha: KV cache ko GPUs ke beech bhejna padta hai.
+
+## Examples
+
+**Example 1: Alag scaling**
+Prefill ke liye 4 GPUs ka pool, decode ke liye 8 GPUs ka pool. Jis pool ki zarurat badhe, sirf usko scale karo.
+
+**Example 2: Interference nahi**
+Ek user ne bahut lamba prompt bheja. Ek hi GPU pe hota to doosre users ke tokens atak jaate. Alag pools me decode chalta rehta hai.
 
 ## Why it matters
 On shared GPUs, long prefills delay decode steps and spoil ITL, and one setting cannot suit both phases. Separating them lets you meet TTFT and ITL targets together and often raises goodput.
