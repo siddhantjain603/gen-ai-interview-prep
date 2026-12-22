@@ -2,12 +2,12 @@
 
 Tick them off when a folder exists.
 
-## System design (new area `system-design/`)
-- [ ] Design a customer-support RAG chatbot
-- [ ] Design a document Q&A system for 1 million documents
-- [ ] Design a multi-tenant LLM gateway (budgets, rate limits, fallback)
-- [ ] Design an agent that books or drafts on the user's behalf
-- [ ] Design an evaluation platform
+## System design (area `system-design/` added)
+- [x] Support RAG chatbot, 1M-document Q&A, LLM gateway, agent with approval, evaluation platform
+- [ ] Design a recommendation or search assistant
+- [ ] Design a voice agent
+- [ ] Design a code assistant
+- [ ] Design a fraud or compliance review pipeline with LLMs
 
 ## Azure and enterprise (area `azure-genai/` added)
 - [x] Foundry, deployments, quotas, content filters, AI Search, identity, cost, gateway, observability
