@@ -9,11 +9,12 @@ Tick them off when a folder exists.
 - [ ] Design an agent that books or drafts on the user's behalf
 - [ ] Design an evaluation platform
 
-## Azure and enterprise (new area `azure-genai/`)
-- [ ] Azure OpenAI deployments, quotas and content filters
-- [ ] Azure AI Search (vector, hybrid, semantic ranker)
-- [ ] Managed identity, Key Vault and private endpoints for LLM apps
-- [ ] Cost and quota management on Azure
+## Azure and enterprise (area `azure-genai/` added)
+- [x] Foundry, deployments, quotas, content filters, AI Search, identity, cost, gateway, observability
+- [ ] Foundry Agent Service in depth
+- [ ] Azure Functions and Container Apps patterns for GenAI
+- [ ] Azure AI Document Intelligence for ingestion
+- [ ] Fine-tuning and evaluation inside Foundry
 
 ## Frameworks
 - [ ] LangChain vs LangGraph vs plain Python

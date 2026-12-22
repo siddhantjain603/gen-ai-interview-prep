@@ -8,6 +8,7 @@ Each topic has an English definition (to say in an interview), a Hinglish explan
 
 | Area | Folder | Contents |
 |---|---|---|
+| Azure GenAI | [`azure-genai/`](azure-genai/README.md) | 10 topics: Foundry, deployment types, quotas, content filters, AI Search, identity, cost, gateway, observability |
 | Production GenAI | [`production-genai/`](production-genai/README.md) | 15 interview questions with structure, model answer, follow-ups and mistakes |
 | LLM inference | [`llm-inference/`](llm-inference/README.md) | 20 topics: tokens, KV cache, batching, quantization, speculative decoding, goodput and more |
 | LLM fundamentals | [`llm-fundamentals/`](llm-fundamentals/README.md) | 8 topics |
