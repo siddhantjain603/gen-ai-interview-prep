@@ -50,7 +50,8 @@ Tick them off when a folder exists.
 - [ ] Batch vs real-time inference
 - [ ] Cost attribution per feature or team
 
-## Behavioural
-- [ ] Walk through your best project (P1 to P4 stories)
-- [ ] Trade-off and disagreement stories
-- [ ] Why switch jobs, why this company
+## Behavioural (area `behavioural/` added)
+- [x] Project walkthrough, decision with data, bug, challenge, honest measurement, gap, constraints, limits, AI-assisted work
+- [ ] Why switch jobs (needs your own words)
+- [ ] Disagreement or conflict story (needs a real example)
+- [ ] Leadership or mentoring story (needs a real example)

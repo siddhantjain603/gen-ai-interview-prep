@@ -8,6 +8,8 @@ Each topic has an English definition (to say in an interview), a Hinglish explan
 
 | Area | Folder | Contents |
 |---|---|---|
+| Behavioural | [`behavioural/`](behavioural/README.md) | 10 common questions with STAR stories from my projects and spoken versions |
+| Mock interview | [`mock-interview/`](mock-interview/README.md) | 55 rapid-fire questions with a place to write your answer and rate confidence |
 | System design | [`system-design/`](system-design/README.md) | 5 GenAI design questions with estimates, diagrams, trade-offs and follow-ups |
 | Azure GenAI | [`azure-genai/`](azure-genai/README.md) | 10 topics: Foundry, deployment types, quotas, content filters, AI Search, identity, cost, gateway, observability |
 | Production GenAI | [`production-genai/`](production-genai/README.md) | 15 interview questions with structure, model answer, follow-ups and mistakes |
