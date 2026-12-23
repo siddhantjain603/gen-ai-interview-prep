@@ -32,6 +32,9 @@ If you keep a secure mapping from placeholders to values you can restore them af
 ## Connection to my projects
 P3 masking numbers are on synthetic resumes only, so say that.
 
+## Sources
+- [Microsoft Presidio](https://microsoft.github.io/presidio/) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

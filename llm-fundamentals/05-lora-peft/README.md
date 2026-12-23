@@ -29,6 +29,10 @@ Fine-tune to change behaviour, style, format or a narrow skill. Use RAG for fres
 **What is the rank in LoRA?**
 The inner size r of the two small matrices. It sets how much the update can express and how many parameters you train.
 
+## Sources
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) (opened and confirmed)
+- [QLoRA](https://arxiv.org/abs/2305.14314) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

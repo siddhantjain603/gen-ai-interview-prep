@@ -32,6 +32,9 @@ Max steps, token and time budgets, repeated-call detection, and a clear failure 
 ## Connection to my projects
 P4 has a grounding check on drafts and step and token budgets.
 
+## Sources
+- [Reflexion](https://arxiv.org/abs/2303.11366) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

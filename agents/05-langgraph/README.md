@@ -32,6 +32,9 @@ Saving state so a run can pause for approval, survive a crash and resume later.
 ## Connection to my projects
 P4 is built on a LangGraph plan/act loop. For persistence I used my own SQLite run store rather than LangGraph's checkpointer, and documented why.
 
+## Sources
+- [LangGraph documentation](https://langchain-ai.github.io/langgraph/) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

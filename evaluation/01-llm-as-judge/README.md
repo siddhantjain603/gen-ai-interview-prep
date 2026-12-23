@@ -32,6 +32,9 @@ When comparing two answers, judges often prefer the one shown first. Randomise t
 ## Connection to my projects
 P2 uses a Gemini judge for faithfulness and correctness; abstentions are scored in plain code.
 
+## Sources
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

@@ -32,6 +32,9 @@ Cost and latency grow, and models can miss details in the middle. Retrieval of t
 ## Connection to my projects
 P4 keeps a shelf of named objects ($resume, $job:id, $match:id, $draft:id).
 
+## Sources
+- [MemGPT](https://arxiv.org/abs/2310.08560) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

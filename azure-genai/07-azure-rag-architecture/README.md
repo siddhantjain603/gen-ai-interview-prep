@@ -32,6 +32,9 @@ Store access control metadata with each chunk and filter retrieval by the user's
 ## Connection to my projects
 My Enterprise RAG project follows this shape with a 9-stage LangGraph pipeline.
 
+## Sources
+- [Microsoft Learn: Relevance scoring in hybrid search using RRF](https://learn.microsoft.com/azure/search/hybrid-search-ranking) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

@@ -29,6 +29,9 @@ Zero-shot gives only instructions. Few-shot adds examples. Chain of thought asks
 **How do you know a prompt change is better?**
 Run old and new prompts on the same dev set, compare the metric and check for regressions per category. Keep a held-out test set untouched.
 
+## Sources
+- [Chain-of-Thought Prompting Elicits Reasoning](https://arxiv.org/abs/2201.11903) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

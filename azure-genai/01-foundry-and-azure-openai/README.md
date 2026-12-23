@@ -32,6 +32,9 @@ A managed service to build and run agents (prompt agents and hosted agents that 
 ## Connection to my projects
 My Enterprise RAG project is a 9-stage LangGraph pipeline on Azure.
 
+## Sources
+- [Microsoft Learn: What is Microsoft Foundry](https://learn.microsoft.com/azure/foundry/what-is-foundry) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

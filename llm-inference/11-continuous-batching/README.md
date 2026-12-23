@@ -29,6 +29,10 @@ Static batching waits for the whole batch to finish. Continuous batching changes
 **What does it need from the system?**
 A scheduler that tracks each request separately and memory management that can add and remove KV cache entries quickly, which is where paged attention helps.
 
+## Sources
+- [Orca: A Distributed Serving System for Transformer-Based Generative Models (OSDI 2022)](https://www.usenix.org/conference/osdi22/presentation/yu) (opened and confirmed)
+- [Efficient Memory Management for LLM Serving with PagedAttention (vLLM)](https://arxiv.org/abs/2309.06180) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

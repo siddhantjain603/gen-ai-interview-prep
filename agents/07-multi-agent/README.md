@@ -32,6 +32,9 @@ More latency and cost, error propagation between agents, harder debugging and ev
 ## Connection to my projects
 P4 v1 is a single agent on purpose; a multi-agent version is planned after it.
 
+## Sources
+- [AutoGen](https://arxiv.org/abs/2308.08155) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

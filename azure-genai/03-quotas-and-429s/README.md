@@ -32,6 +32,9 @@ Limits apply to the deployment and quota, not to the key. The fix is more quota,
 ## Connection to my projects
 P2 uses a fallback chain across providers for the same reason: free-tier daily limits.
 
+## Sources
+- [Microsoft Learn: Quotas and limits](https://learn.microsoft.com/azure/foundry/openai/quotas-limits) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

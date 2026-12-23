@@ -32,6 +32,9 @@ Store it outside the prompt and give the model a short handle or summary, so the
 ## Connection to my projects
 P4 has a tool registry whose calls never raise, and approval-gated tools.
 
+## Sources
+- [OpenAI docs: Function calling](https://platform.openai.com/docs/guides/function-calling) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

@@ -29,6 +29,9 @@ TTFT covers waiting and prefill until the first token. ITL is the steady gap bet
 **What makes ITL spike?**
 Very large batches, a heavy prefill scheduled in the same step, memory pressure or cache eviction.
 
+## Sources
+- [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized LLM Serving](https://arxiv.org/abs/2401.09670) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

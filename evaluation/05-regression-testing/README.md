@@ -32,6 +32,9 @@ Pin versions where possible and run the eval regularly, because behaviour can dr
 ## Connection to my projects
 P2 runs long evaluations on GitHub Actions and publishes results to an eval-results branch.
 
+## Sources
+No single source. This is standard background knowledge or the pattern used in my own projects.
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

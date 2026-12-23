@@ -32,6 +32,9 @@ After the fused ranking. It reranks the top results and its score does not chang
 ## Connection to my projects
 My P2 hybrid-rag-assistant builds the same pipeline by hand (BM25, dense, RRF, FlashRank), so I can explain what the managed service does.
 
+## Sources
+- [Microsoft Learn: Relevance scoring in hybrid search using RRF](https://learn.microsoft.com/azure/search/hybrid-search-ranking) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

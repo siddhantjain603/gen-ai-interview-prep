@@ -32,6 +32,9 @@ Generate several rewrites of the question, retrieve for each, and merge the resu
 ## Connection to my projects
 P2 uses HyDE for dense search only; BM25 keeps the original question.
 
+## Sources
+- [Precise Zero-Shot Dense Retrieval without Relevance Labels (HyDE)](https://arxiv.org/abs/2212.10496) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

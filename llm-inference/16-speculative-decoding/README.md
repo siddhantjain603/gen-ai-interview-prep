@@ -32,6 +32,12 @@ At low batch sizes, where the GPU has spare compute, and on predictable text suc
 **What decides the speedup?**
 The acceptance rate of the draft's tokens and the cost of running the draft.
 
+## Sources
+- [Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192) (opened and confirmed)
+- [Accelerating LLM Decoding with Speculative Sampling](https://arxiv.org/abs/2302.01318) (not re-checked)
+- [Medusa](https://arxiv.org/abs/2401.10774) (not re-checked)
+- [EAGLE](https://arxiv.org/abs/2401.15077) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

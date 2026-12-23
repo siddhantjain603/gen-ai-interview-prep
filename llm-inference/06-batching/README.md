@@ -29,6 +29,9 @@ Decode is limited by reading weights. One read can serve many requests, so token
 **What is the problem with static batching?**
 Short requests wait for the longest one and new requests wait for the whole batch to finish, wasting GPU time.
 
+## Sources
+- [Orca: A Distributed Serving System for Transformer-Based Generative Models (OSDI 2022)](https://www.usenix.org/conference/osdi22/presentation/yu) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

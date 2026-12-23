@@ -32,6 +32,9 @@ No. Requests can be processed in any Azure region. Use Data Zone or regional dep
 ## Connection to my projects
 Source: Microsoft Learn, 'Deployment types' page.
 
+## Sources
+- [Microsoft Learn: Deployment types](https://learn.microsoft.com/azure/foundry/foundry-models/concepts/deployment-types) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

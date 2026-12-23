@@ -29,6 +29,9 @@ Throughput rewards finishing slow requests. Goodput counts only the ones that me
 **How do you choose the SLO?**
 From the product: for chat, a TTFT target for responsiveness and an ITL target near or above reading speed. Different products need different numbers.
 
+## Sources
+- [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized LLM Serving](https://arxiv.org/abs/2401.09670) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

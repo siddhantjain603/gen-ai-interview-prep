@@ -32,6 +32,10 @@ Capability limits. If the model cannot send email or delete data, an injection c
 ## Connection to my projects
 P3 has an injection guard (allow, flag, block) and P4 guards job text; neither is a guarantee, and both are evaluated with a red team.
 
+## Sources
+- [Not what you've signed up for: Indirect Prompt Injection (Greshake et al.)](https://arxiv.org/abs/2302.12173) (not re-checked)
+- [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

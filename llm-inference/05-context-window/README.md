@@ -35,6 +35,9 @@ Output counts toward the same limit. If the prompt fills the window, the reply g
 ## Connection to my projects
 P2: RAG sends only 5 reranked passages, and parent-child retrieval has a 2000-token budget, so the prompt stays small.
 
+## Sources
+- [Lost in the Middle: How Language Models Use Long Contexts](https://arxiv.org/abs/2307.03172) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

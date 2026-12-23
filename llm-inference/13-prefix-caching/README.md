@@ -32,6 +32,10 @@ Prefix caching reuses computation for an identical prompt start but still genera
 ## Connection to my projects
 P1 is a semantic cache. P2 uses a semantic cache too. Prefix caching is a different layer and could be combined with them.
 
+## Sources
+- [vLLM docs: Automatic Prefix Caching](https://docs.vllm.ai/en/latest/features/automatic_prefix_caching.html) (not re-checked)
+- [SGLang (RadixAttention)](https://arxiv.org/abs/2312.07104) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

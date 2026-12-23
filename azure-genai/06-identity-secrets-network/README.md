@@ -32,6 +32,9 @@ It gives the service a private IP in your virtual network so traffic does not cr
 ## Connection to my projects
 In my own projects keys stay in environment variables or secret stores and never in git.
 
+## Sources
+No single source. This is standard background knowledge or the pattern used in my own projects.
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

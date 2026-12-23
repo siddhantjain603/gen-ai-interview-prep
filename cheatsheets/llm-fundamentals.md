@@ -1,0 +1,14 @@
+# Cheat sheet: LLM fundamentals
+
+One page for last-minute revision. Details are in [`llm-fundamentals/`](../llm-fundamentals/README.md).
+
+| Topic | Ek line me | Say this (definition) | Be ready for |
+|---|---|---|---|
+| [Transformer and attention](../llm-fundamentals/01-transformer-attention/README.md) | Attention me har token dekhta hai ki baaki tokens me se kaun uske liye zaroori hain. | A transformer stacks layers of self-attention and feed-forward blocks. | Why divide by sqrt(d)? |
+| [Embeddings](../llm-fundamentals/02-embeddings/README.md) | Embedding text ka 'GPS location' hai meaning ke map pe. Milte-julte matlab paas aate hain. | An embedding is a dense vector that represents the meaning of a text, produced by an embedding model. | Cosine vs dot product? |
+| [Sampling: temperature, top-k, top-p](../llm-fundamentals/03-sampling-temperature-top-p/README.md) | Temperature creativity ka knob hai. Kam = hamesha sabse likely shabd, zyada = random. | At each step the model gives probabilities for the next token. | Is temperature 0 fully deterministic? |
+| [Hallucination](../llm-fundamentals/04-hallucination/README.md) | Model confident hokar galat bolta hai, kyunki wo agla likely shabd banata hai, fact check nahi karta. | A hallucination is fluent output that is not supported by facts or by the provided sources. | How do you reduce hallucinations? |
+| [LoRA and parameter-efficient fine-tuning](../llm-fundamentals/05-lora-peft/README.md) | Poora model retrain karne ki jagah chhoti add-on layers train karo. Kam memory, chhota file. | PEFT methods train a small number of extra parameters and keep the base weights frozen. | Fine-tuning vs RAG? |
+| [RLHF, DPO and alignment](../llm-fundamentals/06-rlhf-dpo/README.md) | Pehle model ko examples se sikhao, phir insaani pasand se behtar jawab ki taraf dhakelo. | After pretraining, models are aligned in steps. | RLHF vs DPO trade-off? |
+| [Prompt engineering](../llm-fundamentals/07-prompt-engineering/README.md) | Prompt model ko kaam samjhane ka brief hai. Saaf brief aur 2-3 examples, to output behtar. | Prompt engineering is designing the input so the model behaves reliably: clear instructions, role and context, examples (few-shot), required output format, delimiters around data, and, for non-reasoning models, step-by-step reasoning (chain of thought). | Zero-shot vs few-shot vs chain of thought? |
+| [Structured outputs and validation](../llm-fundamentals/08-structured-outputs/README.md) | Model se JSON lo jo schema se match kare, aur code me validate karo. Galat ho to bounded retry. | Getting machine-readable output from a model: ask for JSON matching a schema (prompt, JSON mode, schema-constrained decoding or function calling), then validate with a library such as Pydantic. | Why validate even with JSON mode? |

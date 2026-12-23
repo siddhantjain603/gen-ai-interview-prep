@@ -32,6 +32,9 @@ Untrusted servers and tool descriptions can carry prompt injection, tools may ha
 ## Connection to my projects
 I have a GitHub Assistant MCP project (a LangChain ReAct agent that uses MCP).
 
+## Sources
+- [Model Context Protocol](https://modelcontextprotocol.io) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

@@ -29,6 +29,9 @@ Dot products grow with the vector dimension. Without scaling, softmax saturates 
 **Encoder vs decoder models?**
 Encoders (BERT) see the whole sequence in both directions and suit embeddings and classification. Decoder-only models use a causal mask and generate text.
 
+## Sources
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

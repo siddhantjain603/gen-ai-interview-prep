@@ -32,6 +32,10 @@ Their scales differ, so rank-based fusion (RRF) is simpler than a weighted sum o
 ## Connection to my projects
 P2 compares BM25, dense and hybrid with confidence intervals.
 
+## Sources
+- [BEIR benchmark](https://arxiv.org/abs/2104.08663) (not re-checked)
+- [Microsoft Learn: Relevance scoring in hybrid search using RRF](https://learn.microsoft.com/azure/search/hybrid-search-ranking) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

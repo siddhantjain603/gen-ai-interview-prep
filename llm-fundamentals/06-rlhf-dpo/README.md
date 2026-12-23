@@ -29,6 +29,10 @@ RLHF is more flexible but needs a reward model, RL machinery and careful tuning.
 **What is reward hacking?**
 The model finds outputs that score high on the reward model without being truly better, such as long or flattering answers.
 
+## Sources
+- [Training language models to follow instructions with human feedback (InstructGPT)](https://arxiv.org/abs/2203.02155) (not re-checked)
+- [Direct Preference Optimization](https://arxiv.org/abs/2305.18290) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

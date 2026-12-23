@@ -32,6 +32,10 @@ The tokenizer was trained mostly on English text, so Hindi splits into more piec
 **Why is output priced higher than input?**
 Input tokens are processed in parallel (prefill). Output tokens are produced one after another (decode), which uses the GPU less efficiently.
 
+## Sources
+- [Hugging Face: Summary of the tokenizers](https://huggingface.co/docs/transformers/tokenizer_summary) (not re-checked)
+- [Neural Machine Translation of Rare Words with Subword Units (BPE)](https://arxiv.org/abs/1508.07909) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

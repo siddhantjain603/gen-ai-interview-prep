@@ -32,6 +32,9 @@ ReAct decides one step at a time and adapts to results. Plan-and-execute makes a
 ## Connection to my projects
 P4 apply-agent runs a plan/act loop with MAX_STEPS 15 and a token budget.
 
+## Sources
+- [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

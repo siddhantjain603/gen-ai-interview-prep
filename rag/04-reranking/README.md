@@ -32,6 +32,9 @@ If the first stage already ranks the right passage near the top, or the document
 ## Connection to my projects
 P2: FlashRank TinyBERT is the default, MiniLM-L12 is better on the custom set but about 12x slower.
 
+## Sources
+- [Passage Re-ranking with BERT](https://arxiv.org/abs/1901.04085) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

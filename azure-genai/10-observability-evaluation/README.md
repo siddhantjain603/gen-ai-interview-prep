@@ -32,6 +32,9 @@ Sample real traffic, score with evaluators or a judge, add user feedback and com
 ## Connection to my projects
 See production-genai/02-monitoring-llm-app.md.
 
+## Sources
+No single source. This is standard background knowledge or the pattern used in my own projects.
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

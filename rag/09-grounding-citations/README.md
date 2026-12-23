@@ -32,6 +32,9 @@ Keep the answer and mark it unknown. A failing checker must not silently hide an
 ## Connection to my projects
 P2 implements this and reports both strengths and misses.
 
+## Sources
+- [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

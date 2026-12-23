@@ -29,6 +29,9 @@ Memory waste in the KV cache. Requests have unknown final lengths, so reserving 
 **How does it relate to prefix caching?**
 Shared prefixes can point to the same blocks, so many requests use one copy of the prefix's KV cache.
 
+## Sources
+- [Efficient Memory Management for LLM Serving with PagedAttention (vLLM)](https://arxiv.org/abs/2309.06180) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

@@ -32,6 +32,9 @@ Show the exact content and a clear diff, limit approvals to high-impact actions,
 ## Connection to my projects
 P4 never sends email. Drafts need approval bound to a content hash and the recipient is typed by the user.
 
+## Sources
+- [LangGraph documentation (interrupts and persistence)](https://langchain-ai.github.io/langgraph/) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

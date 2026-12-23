@@ -32,6 +32,9 @@ Communication between GPUs in every layer. Over slow links it can erase the bene
 **Tensor vs pipeline parallelism?**
 Tensor splits inside each layer (all GPUs work on every layer). Pipeline splits the layers into stages (each GPU owns some layers), which needs less communication but leaves GPUs idle unless the pipeline is kept full.
 
+## Sources
+- [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](https://arxiv.org/abs/1909.08053) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

@@ -35,6 +35,10 @@ Tensor parallelism splits every layer's matrices across GPUs. Expert parallelism
 ## Connection to my projects
 P2: the gpt-oss models behind the Groq fallback chain are MoE models.
 
+## Sources
+- [Mixtral of Experts](https://arxiv.org/abs/2401.04088) (not re-checked)
+- [Switch Transformers](https://arxiv.org/abs/2101.03961) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

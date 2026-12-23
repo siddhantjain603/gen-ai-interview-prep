@@ -32,6 +32,9 @@ Check the 400 content_filter error and the finish_reason, show a clear message, 
 ## Connection to my projects
 Compare with my own guard in P3 resume-guard, which is rules based and evaluated with a red team.
 
+## Sources
+- [Microsoft Learn: Content filtering](https://learn.microsoft.com/azure/ai-foundry/openai/concepts/content-filter) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

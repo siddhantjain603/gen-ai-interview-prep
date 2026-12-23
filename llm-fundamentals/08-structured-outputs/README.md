@@ -32,6 +32,9 @@ Each retry costs tokens and latency, and a stuck case would loop. After the limi
 ## Connection to my projects
 P3 resume-guard has strict-JSON extraction with validation and retries. It is built and tested with fake models; the real-API run is still pending.
 
+## Sources
+- [Pydantic documentation](https://docs.pydantic.dev) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

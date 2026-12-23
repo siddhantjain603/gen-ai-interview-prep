@@ -29,6 +29,9 @@ Route calls through a gateway that logs tokens per team or key, or use separate 
 **Provisioned vs pay-per-token break-even?**
 Depends on sustained utilisation. If the reserved capacity stays well used, provisioned is cheaper and more predictable; at low or spiky utilisation pay-per-token wins.
 
+## Sources
+- [Microsoft Learn: Deployment types](https://learn.microsoft.com/azure/foundry/foundry-models/concepts/deployment-types) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

@@ -4,6 +4,12 @@ My notes for Generative AI engineering interviews. One folder per area, one fold
 
 Each topic has an English definition (to say in an interview), a Hinglish explanation and two worked examples (for quick revision), why it matters, likely questions with answers, a link to my projects where it applies, and a place for my own questions.
 
+## Start here
+
+- [`STUDY_PLAN.md`](STUDY_PLAN.md): a 7-day plan and a one-day plan.
+- [`cheatsheets/`](cheatsheets/README.md): one table per area for quick revision.
+- Each topic ends with a **Sources** list. Links marked 'opened and confirmed' were opened through search; the others were added from memory and not re-checked. If a link opens something else, fix it.
+
 ## Areas
 
 | Area | Folder | Contents |

@@ -32,6 +32,9 @@ Queueing, prefill (time to first token), then decode, which is the number of out
 ## Connection to my projects
 P2: the answer carries a per-stage latency trace (retrieval, generation, check), and the grounding check costs about 335 to 415 ms at the median.
 
+## Sources
+- [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized LLM Serving](https://arxiv.org/abs/2401.09670) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

@@ -29,6 +29,9 @@ Not always. GPU floating-point behaviour, batching and provider changes can stil
 **Which settings for RAG answers?**
 Low temperature, so the model sticks to the sources instead of inventing details.
 
+## Sources
+- [The Curious Case of Neural Text Degeneration (nucleus sampling)](https://arxiv.org/abs/1904.09751) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

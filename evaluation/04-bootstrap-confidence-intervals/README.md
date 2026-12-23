@@ -32,6 +32,9 @@ It only reflects the sample you have. If the questions are not like real traffic
 ## Connection to my projects
 P2 and P3 report seeded bootstrap intervals.
 
+## Sources
+- Efron (1979): Bootstrap Methods: Another Look at the Jackknife (no link; not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

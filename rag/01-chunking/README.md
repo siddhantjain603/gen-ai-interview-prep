@@ -32,6 +32,9 @@ Fixed-size is simple and predictable. Structure or semantic chunking respects he
 ## Connection to my projects
 P2 uses heading-aware chunks of about 200 tokens with 40 overlap.
 
+## Sources
+- [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

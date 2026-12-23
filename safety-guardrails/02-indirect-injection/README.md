@@ -32,6 +32,9 @@ Build a labelled attack set with different hiding techniques and measure how man
 ## Connection to my projects
 P3 loaders detect hidden text; P4 checks job text before parsing and blocks it if the guard says so.
 
+## Sources
+- [Indirect Prompt Injection (Greshake et al.)](https://arxiv.org/abs/2302.12173) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

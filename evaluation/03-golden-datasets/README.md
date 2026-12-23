@@ -32,6 +32,9 @@ Big enough that the intervals are useful. 30 questions give wide intervals, so s
 ## Connection to my projects
 P2 and P3 use dev/test splits; P1's threshold set is small (13 queries).
 
+## Sources
+- [BEIR benchmark](https://arxiv.org/abs/2104.08663) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

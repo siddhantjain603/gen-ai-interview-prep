@@ -29,6 +29,10 @@ Prefill does large matrix multiplications on many tokens at once, so the GPU's c
 **What happens when a long prefill runs next to decode requests?**
 Decode steps stall behind it and ITL spikes. Chunked prefill splits the prompt into pieces, and disaggregation moves prefill to separate GPUs.
 
+## Sources
+- [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized LLM Serving](https://arxiv.org/abs/2401.09670) (opened and confirmed)
+- [SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills](https://arxiv.org/abs/2308.16369) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

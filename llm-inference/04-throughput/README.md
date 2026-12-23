@@ -29,6 +29,10 @@ Larger batches use the GPU better, so throughput rises, but each request shares 
 **Why is throughput alone a misleading metric?**
 It counts slow requests too. A system can finish many requests that were too slow to be useful. Goodput fixes this.
 
+## Sources
+- [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized LLM Serving](https://arxiv.org/abs/2401.09670) (opened and confirmed)
+- [Orca: A Distributed Serving System for Transformer-Based Generative Models (OSDI 2022)](https://www.usenix.org/conference/osdi22/presentation/yu) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

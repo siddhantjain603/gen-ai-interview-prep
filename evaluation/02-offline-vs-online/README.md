@@ -29,6 +29,9 @@ The dataset may not match real traffic, and online metrics include behaviour suc
 **How do online failures improve offline evals?**
 Sample failed or low-rated production cases, label them and add them to the offline set so the same failure is caught next time.
 
+## Sources
+No single source. This is standard background knowledge or the pattern used in my own projects.
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

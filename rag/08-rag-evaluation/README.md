@@ -32,6 +32,10 @@ A model tends to favour its own style and answers, so using another provider red
 ## Connection to my projects
 P2: dev/test split with seeded bootstrap intervals, evidence-based matching, 8 unanswerable questions, Gemini as judge.
 
+## Sources
+- [Ragas: Automated Evaluation of RAG](https://arxiv.org/abs/2309.15217) (not re-checked)
+- [BEIR benchmark](https://arxiv.org/abs/2104.08663) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

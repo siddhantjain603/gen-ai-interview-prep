@@ -29,6 +29,10 @@ It spreads requests with the same prefix over all replicas, so hit rates drop to
 **What is the trade-off?**
 Cache locality against load balance. The router must weigh both, or one hot replica becomes a bottleneck.
 
+## Sources
+- [NVIDIA Dynamo (GitHub)](https://github.com/ai-dynamo/dynamo) (not re-checked)
+- [llm-d project](https://llm-d.ai) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

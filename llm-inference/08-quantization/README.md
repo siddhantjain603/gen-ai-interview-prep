@@ -32,6 +32,11 @@ Quality can drop, especially at 4-bit or lower or on tasks needing precise reaso
 **Is quantizing weights the same as quantizing the KV cache?**
 No. Weight quantization saves model memory. KV cache quantization saves per-request memory and lets you serve longer contexts or more users.
 
+## Sources
+- [GPTQ](https://arxiv.org/abs/2210.17323) (not re-checked)
+- [AWQ: Activation-aware Weight Quantization](https://arxiv.org/abs/2306.00978) (not re-checked)
+- [LLM.int8()](https://arxiv.org/abs/2208.07339) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

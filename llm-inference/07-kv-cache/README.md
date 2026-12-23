@@ -32,6 +32,10 @@ Often the KV cache. Each user's cache grows with their context, so memory runs o
 **How can you shrink the KV cache?**
 Grouped-query or multi-query attention (fewer KV heads), quantising the cache, shorter contexts, and smarter memory management such as paged attention.
 
+## Sources
+- [Efficient Memory Management for LLM Serving with PagedAttention (vLLM)](https://arxiv.org/abs/2309.06180) (opened and confirmed)
+- [GQA: Training Generalized Multi-Query Transformer Models](https://arxiv.org/abs/2305.13245) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

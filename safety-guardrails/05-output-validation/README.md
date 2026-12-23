@@ -32,6 +32,9 @@ The failure reason and attempt count, so you can see which validations fail most
 ## Connection to my projects
 P3 has validation with retries; P2 returns unknown when the grounding check fails.
 
+## Sources
+- [Pydantic documentation](https://docs.pydantic.dev) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

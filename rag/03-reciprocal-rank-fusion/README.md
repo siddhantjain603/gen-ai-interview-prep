@@ -32,6 +32,10 @@ It dampens the advantage of the very top ranks, so one list's first place does n
 ## Connection to my projects
 P2 uses RRF with k=60 to merge the top 50 of BM25 and dense into the top 20.
 
+## Sources
+- [Microsoft Learn: Relevance scoring in hybrid search using RRF](https://learn.microsoft.com/azure/search/hybrid-search-ranking) (opened and confirmed)
+- Cormack, Clarke, Buettcher (SIGIR 2009): Reciprocal Rank Fusion outperforms Condorcet and individual rank learning methods (no link; not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

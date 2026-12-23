@@ -32,6 +32,9 @@ Only against your own project, with synthetic data and without real credentials 
 ## Connection to my projects
 P3 has a red team with a plain-code judge and defence levels L0 to L4. The model-backed runs are still pending, so no real attack-success numbers exist yet.
 
+## Sources
+- [Red Teaming Language Models with Language Models](https://arxiv.org/abs/2202.03286) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

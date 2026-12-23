@@ -32,6 +32,9 @@ Models are trained on general text. Medical, legal or code text can behave diffe
 ## Connection to my projects
 P1 and P2 use all-MiniLM-L6-v2 (384 dimensions) for the cache and dense retrieval.
 
+## Sources
+- [Sentence-BERT](https://arxiv.org/abs/1908.10084) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

@@ -32,6 +32,10 @@ At large scale with long prompts and strict latency targets. For small deploymen
 **Which problem does it fix?**
 Prefill-decode interference: long prefills stalling other users' token generation.
 
+## Sources
+- [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized LLM Serving](https://arxiv.org/abs/2401.09670) (opened and confirmed)
+- [Splitwise: Efficient Generative LLM Inference Using Phase Splitting](https://arxiv.org/abs/2311.18677) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

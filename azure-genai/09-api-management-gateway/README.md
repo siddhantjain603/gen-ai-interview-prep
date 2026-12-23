@@ -32,6 +32,9 @@ Another hop of latency, another component to run and secure, and a possible sing
 ## Connection to my projects
 In P2 I use LiteLLM for fallback inside the app, which is a small, in-process version of the same idea.
 
+## Sources
+No single source. This is standard background knowledge or the pattern used in my own projects.
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

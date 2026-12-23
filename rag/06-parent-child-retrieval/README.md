@@ -32,6 +32,9 @@ The parent row is scored on parents, not children, so its numbers are not direct
 ## Connection to my projects
 P2 has a parent-child variant with a 2000-token budget.
 
+## Sources
+No single source. This is standard background knowledge or the pattern used in my own projects.
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

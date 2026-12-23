@@ -32,6 +32,9 @@ Shorter prompts, prefix caching, chunked prefill, more capacity or smarter routi
 ## Connection to my projects
 P2: tracing is per stage today; TTFT is not measured separately and could be added to the API response.
 
+## Sources
+- [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized LLM Serving](https://arxiv.org/abs/2401.09670) (opened and confirmed)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

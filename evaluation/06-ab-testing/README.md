@@ -29,6 +29,9 @@ Too few samples, novelty effects, non-stationary traffic, and choosing metrics a
 **Which metrics beyond thumbs up?**
 Task completion, escalation to humans, retries, time to resolution and cost per resolved task.
 
+## Sources
+- Kohavi, Tang, Xu: Trustworthy Online Controlled Experiments (book) (no link; not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

@@ -32,6 +32,9 @@ Build time, memory, tuning parameters, and a small recall loss compared with exa
 ## Connection to my projects
 P1 documents this as a known limit of the in-memory cache.
 
+## Sources
+- [Efficient and robust ANN search using Hierarchical Navigable Small World graphs](https://arxiv.org/abs/1603.09320) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

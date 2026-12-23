@@ -29,6 +29,9 @@ Jailbreak attacks the model's own safety behaviour, usually from the user. Injec
 **Why is output filtering needed too?**
 Input filters miss novel phrasing. An output check catches harmful content that got through.
 
+## Sources
+- [Jailbroken: How Does LLM Safety Training Fail?](https://arxiv.org/abs/2307.02483) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 

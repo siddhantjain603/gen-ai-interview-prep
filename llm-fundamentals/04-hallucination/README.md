@@ -32,6 +32,9 @@ No. You reduce them, measure the rate, and show the user when the system is unsu
 ## Connection to my projects
 P2 has a grounding check. In its stress test it flagged 30 of 30 fabricated answers and 25 of 30 wrong-source answers, and falsely flagged 3 of 30 clean ones.
 
+## Sources
+- [Survey of Hallucination in Natural Language Generation](https://arxiv.org/abs/2202.03629) (not re-checked)
+
 ## My own questions
 Add your questions and answers here as you meet them in interviews.
 
