@@ -18,7 +18,7 @@ Each topic has an English definition (to say in an interview), a Hinglish explan
 | Mock interview | [`mock-interview/`](mock-interview/README.md) | 55 rapid-fire questions with a place to write your answer and rate confidence |
 | System design | [`system-design/`](system-design/README.md) | 5 GenAI design questions with estimates, diagrams, trade-offs and follow-ups |
 | Azure GenAI | [`azure-genai/`](azure-genai/README.md) | 10 topics: Foundry, deployment types, quotas, content filters, AI Search, identity, cost, gateway, observability |
-| Engineering basics | [`engineering-basics/`](engineering-basics/README.md) | 7 topics: HTTP and APIs, databases, Python for AI engineers, concurrency and scaling, streaming, idempotency, retries and backoff |
+| Engineering basics | [`engineering-basics/`](engineering-basics/README.md) | 8 topics: HTTP and APIs, databases, Python for AI engineers, concurrency and scaling, streaming, idempotency, retries and backoff, semantic caching |
 | FDE scenarios | [`fde-scenarios/`](fde-scenarios/README.md) | 6 enterprise and legacy-integration questions: MCP security, runaway agents, batch files, message queues, slow services, data privacy |
 | Production GenAI | [`production-genai/`](production-genai/README.md) | 15 interview questions with structure, model answer, follow-ups and mistakes |
 | LLM inference | [`llm-inference/`](llm-inference/README.md) | 20 topics: tokens, KV cache, batching, quantization, speculative decoding, goodput and more |

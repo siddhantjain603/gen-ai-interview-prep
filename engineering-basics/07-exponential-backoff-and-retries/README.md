@@ -82,4 +82,4 @@ Add your questions and answers here as you meet them in interviews.
   A: 
 
 ---
-[Previous](../06-idempotency/README.md)
+[Previous](../06-idempotency/README.md) | [Next](../08-semantic-caching/README.md)
