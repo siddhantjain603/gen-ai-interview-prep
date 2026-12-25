@@ -11,5 +11,6 @@ Design questions for GenAI roles. Each file follows the same flow so you can reu
 | 3 | [Design a multi-tenant LLM gateway](03-multi-tenant-llm-gateway.md) |
 | 4 | [Design an agent that drafts emails or takes actions for a user](04-agent-with-human-approval.md) |
 | 5 | [Design an LLM evaluation platform](05-llm-evaluation-platform.md) |
+| 6 | [Design a RAG application with all the features (case study)](06-rag-application-full-feature-case-study.md) |
 
 Numbers marked made-up are examples to show how to estimate, not real prices or benchmarks. Add your own designs as new numbered files using [`_template.md`](_template.md).
