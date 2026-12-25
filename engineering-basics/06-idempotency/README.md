@@ -66,4 +66,4 @@ Add your questions and answers here as you meet them in interviews.
   A: 
 
 ---
-[Previous](../05-generators-and-streaming)
+[Previous](../05-generators-and-streaming/README.md) | [Next](../07-exponential-backoff-and-retries/README.md)

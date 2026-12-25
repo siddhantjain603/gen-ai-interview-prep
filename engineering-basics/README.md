@@ -1,6 +1,6 @@
 # Engineering basics
 
-The non-GenAI foundations that AI-engineer interviews still ask about: HTTP and APIs, databases, the Python features behind FastAPI and streaming, how to scale concurrent requests, streaming, and idempotency.
+The non-GenAI foundations that AI-engineer interviews still ask about: HTTP and APIs, databases, the Python features behind FastAPI and streaming, how to scale concurrent requests, streaming, idempotency, and retries.
 
 | # | Topic | Ek line me |
 |---|---|---|
@@ -10,3 +10,4 @@ The non-GenAI foundations that AI-engineer interviews still ask about: HTTP and 
 | 4 | [Concurrency and scaling](04-concurrency-and-scaling/README.md) | Pehle dekho kaam I/O wala hai ya CPU wala, phir chuno: async, threads, processes ya zyada machines. Lamba kaam queue me jaata hai. |
 | 5 | [Generators and streaming](05-generators-and-streaming/README.md) | Generator ek-ek cheez `yield` karta hai. Streaming me LLM ka jawab tukdon me bhejte hain, taaki user ko pehla token jaldi dikhe. |
 | 6 | [Idempotency](06-idempotency/README.md) | Wahi request do baar chal jaye to bhi asar ek hi baar ka ho. Timeout ke baad retry isi se safe hota hai. |
+| 7 | [Exponential backoff and retries](07-exponential-backoff-and-retries/README.md) | Temporary error pe dobara try karo, har baar zyada wait aur thoda random wait ke saath. |
