@@ -1,9 +1,10 @@
 # Engineering basics
 
-The non-GenAI foundations that AI-engineer interviews still ask about: HTTP and APIs, databases, and the Python features behind FastAPI and streaming.
+The non-GenAI foundations that AI-engineer interviews still ask about: HTTP and APIs, databases, the Python features behind FastAPI and streaming, and how to scale concurrent requests.
 
 | # | Topic | Ek line me |
 |---|---|---|
 | 1 | [HTTP and APIs](01-http-and-apis/README.md) | Har LLM app ek API hai. Status code, timeout, retry aur idempotency galat ho to app tootta hai ya paisa dubara kharch hota hai. |
 | 2 | [Databases](02-databases/README.md) | Data kahan rakhna hai (SQL, NoSQL, cache, vector DB) aur usse tez kaise padhna hai (index). |
 | 3 | [Python for AI engineers](03-python-for-ai-engineers/README.md) | async, GIL, generators, type hints aur Pydantic. FastAPI, streaming aur LLM calls inpe chalte hain. |
+| 4 | [Concurrency and scaling](04-concurrency-and-scaling/README.md) | Pehle dekho kaam I/O wala hai ya CPU wala, phir chuno: async, threads, processes ya zyada machines. Lamba kaam queue me jaata hai. |
