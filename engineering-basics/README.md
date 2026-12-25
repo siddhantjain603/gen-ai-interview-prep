@@ -1,6 +1,6 @@
 # Engineering basics
 
-The non-GenAI foundations that AI-engineer interviews still ask about: HTTP and APIs, databases, the Python features behind FastAPI and streaming, and how to scale concurrent requests.
+The non-GenAI foundations that AI-engineer interviews still ask about: HTTP and APIs, databases, the Python features behind FastAPI and streaming, how to scale concurrent requests, and streaming.
 
 | # | Topic | Ek line me |
 |---|---|---|
@@ -8,3 +8,4 @@ The non-GenAI foundations that AI-engineer interviews still ask about: HTTP and 
 | 2 | [Databases](02-databases/README.md) | Data kahan rakhna hai (SQL, NoSQL, cache, vector DB) aur usse tez kaise padhna hai (index). |
 | 3 | [Python for AI engineers](03-python-for-ai-engineers/README.md) | async, GIL, generators, type hints aur Pydantic. FastAPI, streaming aur LLM calls inpe chalte hain. |
 | 4 | [Concurrency and scaling](04-concurrency-and-scaling/README.md) | Pehle dekho kaam I/O wala hai ya CPU wala, phir chuno: async, threads, processes ya zyada machines. Lamba kaam queue me jaata hai. |
+| 5 | [Generators and streaming](05-generators-and-streaming/README.md) | Generator ek-ek cheez `yield` karta hai. Streaming me LLM ka jawab tukdon me bhejte hain, taaki user ko pehla token jaldi dikhe. |

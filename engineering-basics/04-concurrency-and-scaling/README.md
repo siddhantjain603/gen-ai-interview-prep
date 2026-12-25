@@ -77,4 +77,4 @@ Add your questions and answers here as you meet them in interviews.
   A: 
 
 ---
-[Previous](../03-python-for-ai-engineers)
+[Previous](../03-python-for-ai-engineers) | [Next](../05-generators-and-streaming)
