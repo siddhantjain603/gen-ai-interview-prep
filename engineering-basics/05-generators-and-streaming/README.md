@@ -86,4 +86,4 @@ Add your questions and answers here as you meet them in interviews.
   A: 
 
 ---
-[Previous](../04-concurrency-and-scaling)
+[Previous](../04-concurrency-and-scaling) | [Next](../06-idempotency)
